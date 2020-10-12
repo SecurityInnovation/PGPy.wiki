@@ -1,0 +1,1 @@
+[![Packaging status](https://repology.org/badge/vertical-allrepos/python:pgpy.svg)](https://repology.org/project/python:pgpy/versions)
